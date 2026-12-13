@@ -17,10 +17,28 @@ li{margin:0 0 1.4rem}
 a{color:var(--accent);text-decoration:none;font-weight:600}
 a:hover{text-decoration:underline}
 .h{color:var(--muted);font-size:.95rem;font-weight:400;display:block;margin-top:.2rem}
+.entry{margin:0 0 2.5rem}
+.entry-intro{margin:0 0 1.3rem}
+.lbl{font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 .85rem}
+.cards{display:grid;gap:.8rem;margin:0 0 .5rem}
+.card{display:block;padding:1rem 1.1rem;border:1px solid rgba(128,128,128,.25);border-radius:14px}
+.card:hover{text-decoration:none;border-color:var(--accent)}
+.card-t{display:block;font-weight:600;color:var(--accent)}
+.card-d{display:block;color:var(--muted);font-weight:400;font-size:.95rem;margin-top:.25rem}
 </style>
-<main>
+<main data-page="index">
 <h1>ДА ДЕТКА</h1>
 <p class="sub">Романтический сериал про одну реальную пару. Как встретились в баре, ссорились и мирились красиво. Реальные истории, без выдумки.</p>
+<section class="entry">
+<p class="entry-intro">Это её версия и его версия одной истории — и совпадают они редко. Каждая понятна сама по себе: начать можно с любой из трёх, по порядку читать не обязательно.</p>
+<p class="lbl">С чего начать</p>
+<div class="cards">
+<a class="card js-goal" data-goal="entry_pick" href="https://sklleon.github.io/dadetka/ep1.html"><span class="card-t">Я пришла в бар развлечься</span><span class="card-d">Мы записываем этот сериал вдвоём — он и я. Каждый выпуск это один настоящий вечер из наших отношений, рассказа…</span></a>
+<a class="card js-goal" data-goal="entry_pick" href="https://sklleon.github.io/dadetka/ep6.html"><span class="card-t">Я один раз всё организовал сам</span><span class="card-d">Один раз за всё время я решил взять организацию вечера на себя. Один раз.…</span></a>
+<a class="card js-goal" data-goal="entry_pick" href="https://sklleon.github.io/dadetka/special1p.html"><span class="card-t">Мы ходили в рестораны через дорогу</span><span class="card-d">Иногда смотришь назад и понимаешь: вы были в двухстах метрах друг от друга каждую пятницу. Целый год. Он со св…</span></a>
+</div>
+</section>
+<p class="lbl">Все истории по порядку</p>
 <ol>
   <li><a href="https://sklleon.github.io/dadetka/ep1.html">Я пришла в бар развлечься</a><span class="h">Мы записываем этот сериал вдвоём — он и я. Каждый выпуск это один настоящий вечер из наших отношений, рассказа…</span></li>
   <li><a href="https://sklleon.github.io/dadetka/ep2n.html">Он заблокировал меня везде</a><span class="h">Есть ссоры, из которых выходят словами. А есть такие, где слова уже не проходят — все каналы закрыты, переписк…</span></li>
@@ -31,7 +49,7 @@ a:hover{text-decoration:underline}
   <li><a href="https://sklleon.github.io/dadetka/ep6.html">Я один раз всё организовал сам</a><span class="h">Один раз за всё время я решил взять организацию вечера на себя. Один раз.…</span></li>
   <li><a href="https://sklleon.github.io/dadetka/ep7.html">Она шла ко мне через весь зал</a><span class="h">Есть моменты, после которых отношения меняют статус, и никто их не объявляет вслух. Просто до — вы двое отдель…</span></li>
   <li><a href="https://sklleon.github.io/dadetka/ep8.html">Мы пробыли вместе три минуты</a><span class="h">Есть подарки, которые выбираешь неделю, вручаешь с замиранием — и ничего не происходит. А есть перевод, отправ…</span></li>
-  <li><a href="https://sklleon.github.io/dadetka/ep9part1.html">У неё есть правила. Я их не писал</a><span class="h">[Звук: чашки, ложечка. Микрофон.]…</span></li>
+  <li><a href="https://sklleon.github.io/dadetka/ep9part1.html">У неё есть правила. Я их не писал</a><span class="h">У этой женщины к отношениям прилагается инструкция: звонит не она, лишнего не спрашивает. Он живёт по её прави…</span></li>
   <li><a href="https://sklleon.github.io/dadetka/ep9part2.html">Я спросил её напрямую</a><span class="h">В первой части я перечислил всё, чего мне нельзя: звонить первым, спрашивать «где ты», приезжать без приглашен…</span></li>
   <li><a href="https://sklleon.github.io/dadetka/ep10.html">Он стоял у стойки в застёгнутой рубашке</a><span class="h">Столько выпусков подряд этот мужчина рассказывал, какая я замечательная. Но самое интересное он забыл — каким …</span></li>
   <li><a href="https://sklleon.github.io/dadetka/ep11.html">У неё есть название для того времени</a><span class="h">У неё есть название для того времени — «прайм-эра». Это когда совпало всё разом: настроение, компания, погода …</span></li>
@@ -44,11 +62,23 @@ a:hover{text-decoration:underline}
   <li><a href="https://sklleon.github.io/dadetka/special6.html">Я держу обещание, которого никому не давал</a><span class="h">Второй месяц ссоры. Она не хочет отношений и говорит это прямым текстом.…</span></li>
 </ol>
 <p class="sub" style="margin-top:2.5rem">
-<a href="https://dzen.ru/dadetka">Дзен</a> · <a href="https://t.me/dadetka_show">Telegram</a> · <a href="https://vk.com/dadetkashow">ВКонтакте</a> · <a href="https://max.ru/channel_dadetka">MAX</a> · <a href="https://sklleon.github.io/dadetka/rss.xml">RSS</a></p>
+<a class="js-goal" data-goal="out_click" href="https://dzen.ru/dadetka">Дзен</a> · <a class="js-goal" data-goal="out_click" href="https://t.me/dadetka_show">Telegram</a> · <a class="js-goal" data-goal="out_click" href="https://vk.com/dadetkashow">ВКонтакте</a> · <a class="js-goal" data-goal="out_click" href="https://max.ru/channel_dadetka">MAX</a> · <a href="https://sklleon.github.io/dadetka/rss.xml">RSS</a></p>
 </main>
 <script>
 (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
 m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
 (window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
 ym(111041217, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true, scrollDepth:true});
+</script>
+<script>
+(function(){
+  var ID=111041217;
+  function goal(g){ if(window.ym){ ym(ID,"reachGoal",g); } }
+  var m=document.querySelector("main");
+  if(m&&m.getAttribute("data-page")==="story"){ goal("story_open"); }
+  document.addEventListener("click",function(e){
+    var a=e.target.closest("[data-goal]");
+    if(a){ goal(a.getAttribute("data-goal")); }
+  });
+})();
 </script>

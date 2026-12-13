@@ -21,9 +21,16 @@ b{color:var(--accent)}
 i{color:var(--muted)}
 a{color:var(--accent)}
 .nav{font-size:.9rem;margin-bottom:1.5rem}
-.tail{margin-top:2.5rem;padding-top:1.25rem;border-top:1px solid rgba(128,128,128,.3);font-size:.95rem}
+.next{margin:2.5rem 0 1.25rem}
+.next a{display:block;font-weight:600;font-size:1.05rem;text-decoration:none}
+.next a:hover{text-decoration:underline}
+.next-t{display:block;color:var(--muted);font-weight:400;font-size:.95rem;margin-top:.15rem}
+.cta{margin:0 0 1rem}
+.cta a{display:block;text-align:center;background:var(--accent);color:var(--bg);
+padding:.85rem 1rem;border-radius:12px;text-decoration:none;font-weight:600}
+.tail{margin-top:2rem;padding-top:1.25rem;border-top:1px solid rgba(128,128,128,.3);font-size:.95rem}
 </style>
-<main>
+<main data-page="story">
 <p class="nav"><a href="https://sklleon.github.io/dadetka/">← Все выпуски</a></p>
 <img src="https://sklleon.github.io/dadetka/img/Обложка_Спец02_Любовь_на_расстоянии.png" alt="Она прислала список из шести помад">
 <h1>Она прислала список из шести помад</h1>
@@ -95,9 +102,11 @@ a{color:var(--accent)}
 <p><b>ОНА:</b> Это будет нежно.</p>
 <p><b>ОН:</b> До встречи. Да детка.</p>
 <p><b>ОНА:</b> Я живу свою лучшую жизнь. И она сияет — с блёстками и без.</p>
+<div class="next"><a class="js-goal" data-goal="next_story" href="https://sklleon.github.io/dadetka/special3.html">Следующая история →<span class="next-t">Зачем мужчине в 47 подкаст про свою женщину</span></a></div>
+<p class="cta"><a class="js-goal" data-goal="subscribe_click" href="https://t.me/dadetka_show">Подписаться в Telegram — не пропустить продолжение</a></p>
 <div class="tail">
 <p>Это выпуск сериала «Да детка» — реальная история одной пары, рассказанная ими самими.</p>
-<p><a href="https://sklleon.github.io/dadetka/">Все выпуски по порядку</a> · <a href="https://dzen.ru/dadetka">Дзен</a> · <a href="https://t.me/dadetka_show">Telegram</a> · <a href="https://vk.com/dadetkashow">ВКонтакте</a></p>
+<p><a href="https://sklleon.github.io/dadetka/">Все выпуски по порядку</a> · ещё: <a class="js-goal" data-goal="out_click" href="https://dzen.ru/dadetka">Дзен</a> · <a class="js-goal" data-goal="out_click" href="https://vk.com/dadetkashow">ВКонтакте</a></p>
 </div>
 </main>
 <script>
@@ -105,4 +114,16 @@ a{color:var(--accent)}
 m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
 (window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
 ym(111041217, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true, scrollDepth:true});
+</script>
+<script>
+(function(){
+  var ID=111041217;
+  function goal(g){ if(window.ym){ ym(ID,"reachGoal",g); } }
+  var m=document.querySelector("main");
+  if(m&&m.getAttribute("data-page")==="story"){ goal("story_open"); }
+  document.addEventListener("click",function(e){
+    var a=e.target.closest("[data-goal]");
+    if(a){ goal(a.getAttribute("data-goal")); }
+  });
+})();
 </script>
