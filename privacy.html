@@ -1,0 +1,56 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика конфиденциальности — ДА ДЕТКА</title>
+<meta name="description" content="Политика конфиденциальности приложения Da Detka Publisher: автозагрузка собственных видеороликов «Да детки» на YouTube-канал автора через YouTube Data API.">
+<meta name="robots" content="noindex">
+<link rel="alternate" type="application/rss+xml" title="ДА ДЕТКА" href="https://sklleon.github.io/dadetka/rss.xml">
+<style>
+:root{--bg:#F7EFE6;--fg:#1A1013;--accent:#5B0E2D;--muted:#7a6a6f}
+@media(prefers-color-scheme:dark){:root{--bg:#1A1013;--fg:#F7EFE6;--accent:#F3C9C0;--muted:#a39399}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:44rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+h1{font-size:2.1rem;letter-spacing:-.02em;margin:0 0 .4rem}
+h2{font-size:1.25rem;margin:2.2rem 0 .6rem}
+.sub{color:var(--muted);margin:0 0 2rem}
+p{margin:0 0 1rem}
+a{color:var(--accent);text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline}
+code{font:inherit;font-size:.95em;background:color-mix(in srgb,var(--muted) 18%,transparent);padding:.05em .35em;border-radius:.25em}
+.foot{color:var(--muted);font-size:.95rem;margin-top:2.5rem}
+.foot a{font-weight:400}
+</style>
+<main>
+<h1>Политика конфиденциальности «Да детка»</h1>
+<p class="sub">Дата вступления в силу: 18.12.2026</p>
+
+<h2>О приложении</h2>
+<p>«Da Detka Publisher» — служебный инструмент автора проекта «Да детка». Он нужен для одного: автоматически загружать собственные видеоролики «Да детки» на свой YouTube-канал через YouTube Data API v3. Это инструмент одного оператора — автора проекта; публичного приёма чужих данных у приложения нет.</p>
+
+<h2>Какие данные мы собираем</h2>
+<p>Данные пользователей и зрителей приложение не собирает, не хранит и не обрабатывает. У него нет форм, регистрации и приёма чужих материалов. Единственный, кто им пользуется, — автор, загружающий свои ролики на свой же канал.</p>
+
+<h2>Доступ к Google</h2>
+<p>Приложение использует вход через Google (OAuth) исключительно для загрузки видео на YouTube-канал владельца. Запрашивается единственная узкая область доступа — <code>https://www.googleapis.com/auth/youtube.upload</code>. Других областей приложение не запрашивает.</p>
+<p>Токен доступа и refresh-токен хранятся только на сервере владельца и используются только для загрузки роликов. Третьим лицам они не передаются.</p>
+
+<h2>Соответствие политике Google</h2>
+<p>Использование данных и доступов, полученных через API Google, подчиняется <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, включая требования Limited Use. Данные, полученные от YouTube API, применяются только для заявленной функции — загрузки видео на канал владельца. Они не передаются третьим лицам и не используются ни для каких иных целей.</p>
+
+<h2>Контакт</h2>
+<p>По вопросам, связанным с этой политикой: <a href="mailto:cosas.ru@gmail.com">cosas.ru@gmail.com</a>.</p>
+
+<p class="foot">
+<a href="https://sklleon.github.io/dadetka/">Все выпуски по порядку</a> ·
+<a href="https://dzen.ru/dadetka">Дзен</a> ·
+<a href="https://t.me/dadetka_show">Telegram</a> ·
+<a href="https://vk.com/dadetkashow">ВКонтакте</a> ·
+<a href="https://max.ru/channel_dadetka">MAX</a></p>
+</main>
+<script>
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+ym(111041217, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true, scrollDepth:true});
+</script>
